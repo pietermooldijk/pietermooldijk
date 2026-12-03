@@ -1,6 +1,6 @@
 <!-- Banner ganz oben -->
 <p align="center">
-  <img src="./banner.png" alt="Pieter Mooldijk Header Banner" width="100%" />
+  <img src="[./banner.png](https://gametstudios.media/assets/images/members/pieter_dc_banner_2.webp)" alt="Pieter Mooldijk Header Banner" width="100%" />
 </p>
 
 <h1 align="center">Hi, ich bin Pieter 👋</h1>
