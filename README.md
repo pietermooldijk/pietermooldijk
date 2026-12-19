@@ -3,7 +3,7 @@
   <img src="https://gametstudios.media/assets/images/members/pieter_dc_banner_2.webp" alt="Pieter Mooldijk Header Banner" width="100%" />
 </p>
 
-<h1 align="center">Hi, ich bin Pieter 👋</h1>
+<h1 align="center">Hey, ich bin Pieter 👋</h1>
 
 <p align="center">
   <em>Multimedia-Produzent • Creative Developer • Visueller Gestalter</em>
